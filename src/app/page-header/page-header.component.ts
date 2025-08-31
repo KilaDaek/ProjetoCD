@@ -31,6 +31,6 @@ export class PageHeaderComponent {
 
   async logout(): Promise<void> {
   await this.authService.logout();
-  this.router.navigate(['/login']); // ou a rota que quiseres
+  this.router.navigate(['/login']);
 }
 }

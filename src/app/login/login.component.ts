@@ -31,7 +31,7 @@ export class LoginComponent {
         if (result.error) {
           this.errorMessage = result.error.message;
         } else {
-          this.router.navigateByUrl('/homepage');
+          this.router.navigateByUrl('/openfood');
         }
       });
   }

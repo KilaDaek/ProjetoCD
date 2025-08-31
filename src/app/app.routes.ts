@@ -1,7 +1,8 @@
 import { Routes } from '@angular/router';
 import { RegisterComponent } from './register/register.component';
 import { LoginComponent } from './login/login.component';
-import { HomepageComponent } from './homepage/homepage.component';
+import { OpenfoodComponent } from './food/openfood.component';
+import { ProdutoDetailComponent } from './produto-detail/produto-detail.component';
 
 export const routes: Routes = [
   {
@@ -16,8 +17,12 @@ export const routes: Routes = [
     path: 'login',
     component: LoginComponent,
   },
-  {
-    path: 'homepage',
-    component: HomepageComponent,
+   {
+    path: 'openfood', // nova rota
+    component: OpenfoodComponent,
   },
+{
+    path: 'produto/:code',
+    component: ProdutoDetailComponent,  // 👈 nova rota para detalhe
+  }
 ];

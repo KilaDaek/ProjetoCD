@@ -1,0 +1,184 @@
+/* Fundo da página */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #E8F5E9, #C8E6C9); /* tons de verde suave */
+}
+
+/* Container principal */
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* Título */
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2E7D32; /* verde escuro */
+}
+
+/* Barra de pesquisa */
+.search {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  gap: 0.5rem;
+}
+
+.search input {
+  padding: 0.6rem 1rem;
+  border: 1px solid #A5D6A7;
+  border-radius: 8px;
+  width: 60%;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.search input:focus {
+  border-color: #4CAF50;
+  outline: none;
+}
+
+.search button {
+  background-color: #FFA726; /* laranja saudável */
+  color: white;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.search button:hover {
+  background-color: #FFB74D;
+}
+
+/* Resultados */
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Card do produto */
+.card {
+  background: #FFF8E1; /* bege claro */
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Imagem do produto */
+.thumb {
+  text-align: center;
+  background: #C8E6C9; /* verde claro */
+  padding: 1rem;
+}
+
+.thumb img {
+  max-width: 100px;
+  max-height: 100px;
+  object-fit: contain;
+}
+
+/* Informações do produto */
+.meta {
+  padding: 1rem;
+  flex: 1;
+}
+
+.meta h3 {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+  color: #2E7D32;
+}
+
+.meta p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+/* Nutrientes */
+.nutri {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  margin-bottom: 0.8rem;
+}
+
+.nutri span {
+  background: #A5D6A7; /* verde suave */
+  color: #1B5E20; /* verde forte */
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+}
+
+/* Botão do card */
+.meta button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 0.9rem;
+}
+
+.meta button:hover {
+  background: #388E3C;
+}
+
+/* Mensagem de erro */
+.error {
+  color: #E53935;
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+/* Overlay de loading */
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2E7D32;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #ddd;
+  border-top: 5px solid #4CAF50;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

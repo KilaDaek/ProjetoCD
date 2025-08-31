@@ -1,0 +1,26 @@
+<div class="container" *ngIf="!loading && product">
+  <h2>{{ product.product_name || 'Sem nome' }}</h2>
+  <p><b>Marca:</b> {{ product.brands || 'Desconhecida' }}</p>
+
+  <img *ngIf="product.image_front_url" 
+       [src]="product.image_front_url" 
+       alt="Imagem do produto" 
+       class="product-img"/>
+
+  <div class="nutri">
+    <p>🍬 Açúcar: {{ product.nutriments?.sugars_100g || '—' }} g/100g</p>
+    <p>💪 Proteínas: {{ product.nutriments?.proteins_100g || '—' }} g/100g</p>
+    <p>🌾 Fibra: {{ product.nutriments?.fiber_100g || '—' }} g/100g</p>
+    <p>🧈 Gord. sat.: {{ product.nutriments?.['saturated-fat_100g'] || '—' }} g/100g</p>
+     <button (click)="goBack()" class="back-btn">⬅️ Voltar</button>
+  </div>
+ 
+
+  <div class="score-box">
+    <h3>⚖️ Pontuação de Saudabilidade: {{ calculateHealthScore(product) }}/10</h3>
+    <p>{{ getRecommendation(product) }}</p>
+  </div>
+</div>
+
+<div *ngIf="loading">Carregando...</div>
+<div *ngIf="error" class="error">{{ error }}</div>

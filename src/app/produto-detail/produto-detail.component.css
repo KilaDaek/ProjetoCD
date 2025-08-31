@@ -1,0 +1,72 @@
+/* Fundo da página */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #E8F5E9, #C8E6C9); /* tons de verde suave */
+}
+
+/* Container principal */
+.container {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: #FFF8E1; /* bege claro suave */
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Imagem do produto */
+.product-img {
+  max-width: 200px;
+  display: block;
+  margin: 1rem auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Nutrientes */
+.nutri p {
+  background: #C8E6C9; /* verde claro saudável */
+  color: #2E7D32; /* verde escuro */
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  margin: 0.3rem 0;
+  font-weight: 500;
+}
+
+/* Caixa de pontuação */
+.score-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #A5D6A7; /* verde suave */
+  font-size: 1rem;
+  text-align: center;
+}
+
+.score-box h3 {
+  margin: 0 0 0.5rem;
+  color: #1B5E20; /* verde forte */
+}
+
+.score-box p {
+  color: #2E7D32; /* verde escuro */
+  margin: 0;
+}
+.back-btn {
+  background: #A5D6A7;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease-in-out;
+}
+
+.back-btn:hover {
+  background: #2E7D32;
+}
+
